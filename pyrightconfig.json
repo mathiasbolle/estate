@@ -1,0 +1,6 @@
+{
+  "venvPath": "/Users/mathias/Projects/social_housing_base",
+  "venv": ".venv",
+  "extraPaths": ["/Users/mathias/Odoo/Odoo-19.0-community"],
+  "include": ["odoo/odoo"],
+}

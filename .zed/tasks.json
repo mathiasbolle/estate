@@ -9,7 +9,7 @@
       "--addons-path=addons/,../enterprise/,$ZED_WORKTREE_ROOT/..",
       "-d",
       "odoo_dev",
-      "-i", //instead of u
+      "-u", //instead of u
       "estate",
       "--config=odoo.conf",
       "--dev=xml",
